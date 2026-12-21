@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>nx-graphs — radial tree demo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/fscss@1.2.7/runtime.min.js" defer></script>
+  <style>
+@import((*) from "../nx-graphs.fscss")
+
+@nx-root()
+@nx-page(body)
+@nx-stage(.nx-stage)
+@nx-hub(.nx-hub)
+@nx-stack(.nx-stack)
+@nx-node(.nx-node)
+@nx-wires(.nx-wires, 16)
+@nx-beam(.nx-beam)
+@nx-targets(.nx-targets)
+  </style>
+</head>
+<body>
+  <div class="nx-stage">
+    <div class="nx-beam"></div>
+    <div class="nx-wires"></div>
+
+    <div class="nx-hub">
+      <div class="nx-hub-orb"></div>
+      <p class="nx-hub-title">Federal Decree-Law<br/>No. 45 of 2021</p>
+      <p class="nx-hub-sub">Data protection hub</p>
+    </div>
+
+    <div class="nx-stack">
+      <div class="nx-node">
+        <div class="nx-count">18</div>
+        <div class="nx-meta"><strong>Services</strong><span>Linked</span></div>
+      </div>
+      <div class="nx-node">
+        <div class="nx-count">3</div>
+        <div class="nx-meta"><strong>Entities</strong><span>Core</span></div>
+      </div>
+      <div class="nx-node is-active">
+        <div class="nx-count">24</div>
+        <div class="nx-meta"><strong>Related Federal Laws</strong><span>Primary</span></div>
+      </div>
+      <div class="nx-node">
+        <div class="nx-count">32</div>
+        <div class="nx-meta"><strong>KPIs</strong><span>Tracked</span></div>
+      </div>
+      <div class="nx-node">
+        <div class="nx-count">12</div>
+        <div class="nx-meta"><strong>Related Federal Laws</strong><span>Secondary</span></div>
+      </div>
+    </div>
+
+    <div class="nx-targets">
+      <div class="nx-chip" style="top:6.9%"><span class="nx-chip-name">Bank of New York</span><span class="nx-chip-tags"><i class="nx-tag"></i><i class="nx-tag t2"></i></span></div>
+      <div class="nx-chip" style="top:12.5%"><span class="nx-chip-name">Federal Law No.</span><span class="nx-chip-tags"><i class="nx-tag t3"></i></span></div>
+      <div class="nx-chip" style="top:18.1%"><span class="nx-chip-name">Emirates NBD</span><span class="nx-chip-tags"><i class="nx-tag"></i><i class="nx-tag t4"></i></span></div>
+      <div class="nx-chip" style="top:23.7%"><span class="nx-chip-name">Capital One Ent.</span><span class="nx-chip-tags"><i class="nx-tag t2"></i></span></div>
+      <div class="nx-chip" style="top:29.3%"><span class="nx-chip-name">East West Bank</span><span class="nx-chip-tags"><i class="nx-tag"></i><i class="nx-tag t3"></i></span></div>
+      <div class="nx-chip" style="top:34.9%"><span class="nx-chip-name">Citigroup</span><span class="nx-chip-tags"><i class="nx-tag t2"></i><i class="nx-tag t4"></i></span></div>
+      <div class="nx-chip" style="top:40.5%"><span class="nx-chip-name">Federal Decree</span><span class="nx-chip-tags"><i class="nx-tag"></i></span></div>
+      <div class="nx-chip" style="top:46.1%"><span class="nx-chip-name">Bank of New York</span><span class="nx-chip-tags"><i class="nx-tag t3"></i><i class="nx-tag"></i></span></div>
+      <div class="nx-chip" style="top:51.7%"><span class="nx-chip-name">Capital One Ent.</span><span class="nx-chip-tags"><i class="nx-tag t2"></i></span></div>
+      <div class="nx-chip" style="top:57.3%"><span class="nx-chip-name">East West Bank</span><span class="nx-chip-tags"><i class="nx-tag t4"></i></span></div>
+      <div class="nx-chip" style="top:62.9%"><span class="nx-chip-name">Emirates Digital</span><span class="nx-chip-tags"><i class="nx-tag"></i><i class="nx-tag t2"></i></span></div>
+      <div class="nx-chip" style="top:68.5%"><span class="nx-chip-name">Federal Law No.</span><span class="nx-chip-tags"><i class="nx-tag t3"></i><i class="nx-tag"></i></span></div>
+      <div class="nx-chip" style="top:74.1%"><span class="nx-chip-name">Bank of New York</span><span class="nx-chip-tags"><i class="nx-tag t4"></i></span></div>
+      <div class="nx-chip" style="top:79.7%"><span class="nx-chip-name">Capital One Ent.</span><span class="nx-chip-tags"><i class="nx-tag t2"></i><i class="nx-tag t3"></i></span></div>
+      <div class="nx-chip" style="top:85.3%"><span class="nx-chip-name">East West Bank</span><span class="nx-chip-tags"><i class="nx-tag"></i></span></div>
+      <div class="nx-chip" style="top:91.0%"><span class="nx-chip-name">Citigroup</span><span class="nx-chip-tags"><i class="nx-tag t2"></i></span></div>
+    </div>
+  </div>
+</body>
+</html>

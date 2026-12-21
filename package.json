@@ -1,0 +1,53 @@
+{
+  "name": "nx-graphs",
+  "version": "1.0.0",
+  "description": "Pure-CSS radial / fan link graphs for the FSCSS ecosystem — hub, metric stack, uri()-masked tree wires, target chips. Requires FSCSS ≥ 1.2.7.",
+  "extension": "fscss",
+  "fscss_version": ">=1.2.7",
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fscss-ttr/nx-graphs.fscss"
+  },
+  "bugs": {
+    "url": "https://github.com/fscss-ttr/nx-graphs.fscss/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "nx-*",
+      "helpers": [
+        "nx-root(root:root)",
+        "nx-page(st:body)",
+        "nx-stage(st:.nx-stage)",
+        "nx-hub(st:.nx-hub)",
+        "nx-stack(st:.nx-stack)",
+        "nx-node(st:.nx-node)",
+        "nx-wires(st:.nx-wires, n:16)",
+        "nx-beam(st:.nx-beam)",
+        "nx-targets(st:.nx-targets)"
+      ]
+    },
+    "modules": [
+      "./nx-graphs.fscss"
+    ],
+    "remote": "./nx-graphs.fscss"
+  },
+  "author": {
+    "name": "fscss-ttr"
+  },
+  "keywords": [
+    "fscss",
+    "css",
+    "library",
+    "lightweight",
+    "fscss-based",
+    "radial-graph",
+    "tree",
+    "link-graph",
+    "mask-image",
+    "uri",
+    "dashboard-ui",
+    "utility"
+  ],
+  "license": "MIT"
+}
