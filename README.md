@@ -2,7 +2,7 @@
 
 > Pure-CSS radial / fan **link graphs** for the FSCSS ecosystem.  
 > Hub · Metric stack · `uri()`-masked tree wires · Target chips  
-> **No SVG DOM · No canvas · No JS chart runtime**
+> **No SVG DOM · No canvas · No JS runtime**
 
 [![FSCSS](https://img.shields.io/badge/FSCSS-%E2%89%A51.2.7-333333?style=for-the-badge)](https://fscss.devtem.org)  
 [![License](https://img.shields.io/badge/license-MIT-50CDAA?style=for-the-badge)](LICENSE)
